@@ -1,0 +1,146 @@
+{
+ "source": "BBC News",
+ "updated": "2026-12-05T09:07:47+00:00",
+ "sections": {
+  "top": {
+   "name": "Top stories",
+   "items": [
+    "Keep AI under human control or risk extinction, Anthropic investor warns",
+    "Heart surgeon linked to seven patient deaths sacked by NHS",
+    "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+    "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+    "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+    "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+    "Meet the face behind a viral AI chatbot",
+    "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
+    "She spent millions on her ex-husband and his family - then they brutally killed her",
+    "The air in our city is now so toxic, we limit our three-year-old's time outside",
+    "Warren Buffett made billions - here's what you can learn from his approach to money",
+    "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+    "Hugh Jackman's Norwich City investment: how he fell for an unfashionable club",
+    "US Ambassador to UN Mike Waltz named as new White House press secretary",
+    "Mayor Luke Campbell quits Reform UK"
+   ]
+  },
+  "world": {
+   "name": "World",
+   "items": [
+    "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+    "US Ambassador to UN Mike Waltz named as new White House press secretary",
+    "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+    "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+    "She spent millions on her ex-husband and his family - then they brutally killed her",
+    "Highway tunnel fire in China kills 26, state media reports",
+    "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
+    "Keep AI under human control or risk extinction, Anthropic investor warns",
+    "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+    "The biggest revelations of Jensen Huang's week in Washington",
+    "US Supreme Court will not stop Fort Hood attacker's execution",
+    "Five killed in explosion at Russian nuclear centre, officials say",
+    "Chris Hemsworth charged at by man at Avengers event",
+    "The air in our city is now so toxic, we limit our three-year-old's time outside",
+    "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress"
+   ]
+  },
+  "uk": {
+   "name": "UK",
+   "items": [
+    "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
+    "Mayor Luke Campbell quits Reform UK",
+    "Girl dies after Channel small boat crossing attempt",
+    "Man, 28, denies killing politician Ann Widdecombe",
+    "Parcel-theft victims tackle the crimes police can't stop",
+    "Chancellor confirms £1.2bn miners' pension cash move",
+    "Relax rules on under-16s working to boost Christmas jobs, Tories say",
+    "State pension and child maintenance sites back online after cyber-attack",
+    "Man denies offering to help Iranian intelligence service",
+    "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+    "Government backs proposed law extending compulsory sex education to 18",
+    "Welsh gender service review finds five patients unsuitable for surgery, with 21 to go ahead",
+    "British runner still in intensive care after crash",
+    "Woman claims £12m lottery prize six months after ticket thrown in bin",
+    "GB News loses legal challenge over £100,000 Ofcom fine"
+   ]
+  },
+  "business": {
+   "name": "Business",
+   "items": [
+    "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+    "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+    "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+    "Wall Street to launch all-night share trading",
+    "OECD upgrades UK growth outlook but says inflation risks remain",
+    "Why people see totally different social media comments",
+    "State pension and child maintenance sites back online after cyber-attack",
+    "Chancellor confirms £1.2bn miners' pension cash move",
+    "Silly, practical or thoughtful - what makes the best Secret Santa gift?",
+    "The biggest revelations of Jensen Huang's week in Washington",
+    "Bitcoin hits two-year low over AI encryption fears",
+    "Number of billionaires hits record high, banking giant says",
+    "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+    "Designer Sir Paul Smith pledges estate to foundation",
+    "Who are the winners and losers from the Scottish Budget?"
+   ]
+  },
+  "technology": {
+   "name": "Technology",
+   "items": [
+    "Meet the face behind a viral AI chatbot",
+    "Keep AI under human control or risk extinction, Anthropic investor warns",
+    "The biggest revelations of Jensen Huang's week in Washington",
+    "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+    "Tech giants agree to 10 rules for AI development after meeting with the King",
+    "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+    "Game companies told to do more to protect children from loot boxes",
+    "Bitcoin hits two-year low over AI encryption fears",
+    "Why people see totally different social media comments",
+    "China seeks to regulate relationships between humans and robots",
+    "What is the threat to online security and how worried should we be?",
+    "Tech companies issue urgent call for advanced security over AI threat",
+    "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+    "Tech Life",
+    "Tech Now"
+   ]
+  },
+  "science": {
+   "name": "Science",
+   "items": [
+    "Two people and dog rescued from fast moving floodwaters in Arizona",
+    "'I can't go home', Nepal flood survivor recalls",
+    "Dolphin sightings hit record levels off west coast of Scotland",
+    "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
+    "The survivor who still can't go home 100 days after Nepal flood",
+    "Carney abandons 2030 climate target as his major projects bill advances",
+    "How 2026 became one of the most extraordinary weather years on record",
+    "How raising cows taught city kids about their food",
+    "Watch: World's largest wildlife crossing opens in California",
+    "Unusual yellow warning for fog could cause longer journey times",
+    "Farmers could be 'legally exposed' unless water pollution rules approved",
+    "The project mapping out NI's coastlines for future generations",
+    "Botswana investigates deaths of over 40 elephants after water pump failure",
+    "Volunteers plant hundreds of wildflowers for bees",
+    "Reform deputy calls for transparency after zoo award"
+   ]
+  },
+  "sport": {
+   "name": "Sport",
+   "items": [
+    "From Anfield to Harvard: Origi on Liverpool and life after football",
+    "Bancroft in Test contention despite Cummins issues",
+    "Biting row in heavyweight bout before McKenna defends title",
+    "Trump overcomes O'Sullivan to reach UK semi-finals",
+    "McIlroy nine shots off lead at Australian Open",
+    "Toone's England comeback a show of character",
+    "Bristol hold off Bath to clinch impressive win",
+    "Man-management is harder without full control of your club - Pulis",
+    "Fernandes needs to show calmness and manners with officials - Pochettino",
+    "European giants eye Donnarumma - Saturday's gossip",
+    "Who am I? Plus today's other quizzes",
+    "Woods still off the pace but going in 'right direction'",
+    "Norris heads Verstappen in Abu Dhabi practice",
+    "Who is talking rubbish? Sutton's predictions v Count Binface",
+    "'No plans' to loan out teenager Dowman - Arteta"
+   ]
+  }
+ }
+}

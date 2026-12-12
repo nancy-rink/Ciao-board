@@ -1,0 +1,146 @@
+{
+ "source": "BBC News",
+ "updated": "2026-12-12T02:58:13+00:00",
+ "sections": {
+  "top": {
+   "name": "Top stories",
+   "items": [
+    "Burnham releases list of 54 events showing dealings with Manchester City",
+    "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+    "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+    "Outdated 'no water' advice for surgery patients scrapped by NHS",
+    "Who is 'ethical hacker' behind apparent passport details leak?",
+    "Temperatures could reach 17C as exceptionally mild weather heads for the UK",
+    "Ryanair reports data breach, affecting half a million passengers",
+    "Blind BBC News correspondent has surgery to remove both eyes",
+    "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+    "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+    "MP Sultana quits Your Party she founded with Corbyn",
+    "This killer psychiatrist escaped prison by impersonating her daughter. Then she vanished",
+    "We said goodbye to our brothers and never saw them alive again",
+    "I tried to lower my biological age by 10 years in 10 weeks - here's how",
+    "The Papers: 'Slippery Burnham at 54 events' and 'Princesses return'"
+   ]
+  },
+  "world": {
+   "name": "World",
+   "items": [
+    "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+    "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+    "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+    "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+    "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+    "Eritreans flee to the mountains as military call-up intensifies",
+    "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+    "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+    "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+    "India-Bangladesh water treaty set to expire with no deal in sight",
+    "Canada has been quietly building its first ever foreign spy service, Carney says",
+    "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+    "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+    "Men posing as hockey players for US visas admit never playing hockey, Pakistan police say",
+    "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs"
+   ]
+  },
+  "uk": {
+   "name": "UK",
+   "items": [
+    "Burnham releases list of 54 events showing dealings with Manchester City",
+    "Outdated 'no water' advice for surgery patients scrapped by NHS",
+    "Temperatures could reach 17C as exceptionally mild weather heads for the UK",
+    "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+    "Blind BBC News correspondent has surgery to remove both eyes",
+    "Ministers urged to 'get a grip' on wellness industry",
+    "Catherine hosts annual royal carol service at Westminster Abbey",
+    "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+    "World's oldest person dies aged 117",
+    "Driving tests facing disruption from strike action next week",
+    "UK economy stalls in October but overall growth robust",
+    "No decision has been made on BBC funding yet, says Burnham",
+    "Labour Party systems offline over weekend after data hack",
+    "NHS contract with Palantir to cost three times original estimate",
+    "Hundreds of head-injury claims thrown out of landmark rugby case"
+   ]
+  },
+  "business": {
+   "name": "Business",
+   "items": [
+    "Ryanair reports data breach, affecting half a million passengers",
+    "Jensen Huang was unsure if he had security clearance. How is that possible?",
+    "UK economy stalls in October but overall growth robust",
+    "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+    "From Christmas parties to leaving dos: Should you always go to work socials?",
+    "Why packaging is becoming collectable",
+    "Oil price falls to lowest since August on US-Iran war peace hopes",
+    "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+    "NHS contract with Palantir to cost three times original estimate",
+    "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
+    "What GWR renationalisation means for passengers",
+    "Construction jobs shielded as visa rules tightened further",
+    "Who is Time Person of The Year Dario Amodei?",
+    "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+    "Royal Mail six-day delivery duty may need to change, regulator says"
+   ]
+  },
+  "technology": {
+   "name": "Technology",
+   "items": [
+    "Ryanair reports data breach, affecting half a million passengers",
+    "Jensen Huang was unsure if he had security clearance. How is that possible?",
+    "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+    "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+    "Acorn Computers co-founder Chris Curry dies aged 80",
+    "Oil price falls to lowest since August on US-Iran war peace hopes",
+    "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+    "Who is Time Person of The Year Dario Amodei?",
+    "Why packaging is becoming collectable",
+    "AI firms want Australia to change copyright laws - artists are crying foul",
+    "ChatGPT spots man is having stroke in chat about tech support",
+    "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+    "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+    "Tech Life",
+    "Tech Now"
+   ]
+  },
+  "science": {
+   "name": "Science",
+   "items": [
+    "Rare bats get £260k home renovation to protect species",
+    "Will there be clear skies for the peak of the Geminid meteor shower?",
+    "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+    "Second terminal to reopen at Holyhead Port in the new year",
+    "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
+    "Tax rebates to help councils clear up illegal waste sites",
+    "Elephants join search for Indian tiger on the loose for six days",
+    "2027 'virtually certain' to be world's hottest on record, says Met Office",
+    "Why this super El Niño is raising new questions about our changing climate",
+    "Elephant grave offers rare glimpse into life of early humans",
+    "Tiny footprints lead to new nests of the elusive dormouse",
+    "Scotland's climate risk outpacing preparedness, advisors warn",
+    "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
+    "Riverbank hero finds pulling up invasive plants 'extremely satisfying'",
+    "A resurgence for the soap that grows on trees"
+   ]
+  },
+  "sport": {
+   "name": "Sport",
+   "items": [
+    "Littler sweeps past Kist to start Worlds title defence",
+    "Rosenior, a Paris derby and the Ligue 1 title race",
+    "What time are the ringwalks? All you need to know about Fury v Joshua",
+    "When the world stopped for Cardiff's first Battle of Britain",
+    "Northampton seize victory at Stade in Champions Cup",
+    "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
+    "Former France and Spurs keeper Lloris retires at 39",
+    "207? 77? 42? Calculating how many points Man City could be deducted",
+    "Burnham releases list of 54 events showing dealings with Manchester City",
+    "Duckett relishing 'fresh start' post Bazball",
+    "Fury v Joshua - heavyweight title fight predictions",
+    "Cordina ends year with win on Fury-Joshua undercard",
+    "What Fury-AJ superfight tells us about future of boxing",
+    "Will Fury v Joshua be defining fight of their careers?",
+    "Fury v Joshua - Cardiff's big fight-night history"
+   ]
+  }
+ }
+}

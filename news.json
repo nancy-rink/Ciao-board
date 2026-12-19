@@ -1,0 +1,146 @@
+{
+ "source": "BBC News",
+ "updated": "2026-12-19T09:17:15+00:00",
+ "sections": {
+  "top": {
+   "name": "Top stories",
+   "items": [
+    "Cambridge chancellor denies misconduct towards students after university investigation",
+    "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
+    "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+    "Married at First Sight UK cast members urge Ofcom to investigate show",
+    "Grooming gangs made victims 'dig their own graves', inquiry told",
+    "Chinese premiere of Dune: Part Three cancelled",
+    "The best albums and songs of 2026",
+    "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis",
+    "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
+    "You love your partner, but who wins the fight over where to spend Christmas?",
+    "How the 'barefoot-luxury' tourism boom in Mexico's Tulum went bust",
+    "Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride",
+    "The Papers: 'Museum state' and 'In the bleak Mid-Windsor'",
+    "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+    "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing"
+   ]
+  },
+  "world": {
+   "name": "World",
+   "items": [
+    "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+    "Chinese premiere of Dune: Part Three cancelled",
+    "US says thousands of Somali refugees could be deported",
+    "Ukraine strikes Russian bridge to Crimea, Russia says",
+    "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+    "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+    "Fiji extends state of disaster as El Niño fuels severe drought",
+    "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+    "Release of new Epstein files face uncertain path even with new law, legal experts say",
+    "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+    "UN peacekeepers to phase out Lebanon withdrawal over next year",
+    "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+    "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+    "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
+    "US fans enjoy 'Dunesday' as blockbuster films released on same day"
+   ]
+  },
+  "uk": {
+   "name": "UK",
+   "items": [
+    "Cambridge chancellor denies misconduct towards students after university investigation",
+    "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
+    "Grooming gangs made victims 'dig their own graves', inquiry told",
+    "Britain can't be a 'museum state', says Burnham on Lords plans",
+    "Married at First Sight UK cast members urge Ofcom to investigate show",
+    "Fresh talks on future of Chagos Islands set for new year",
+    "Meet Donut - a deaf cat with the world's loudest miaow",
+    "Government publishes data on foreign national convictions after legal challenge",
+    "Church gave 'cult' priest licence to abuse, says victim",
+    "Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride",
+    "Family of boy, 12, who died after cardiac arrests say they were 'let down at every point'",
+    "Boy detained for 15 years for school murder attempt",
+    "Strictly's first deaf contestant rarely goes to theatre because shows are not captioned",
+    "Schoolgirl from viral BBC clip now senior lawyer with an OBE",
+    "Girlfriend will help choose my new eyes, says blind BBC journalist after surgery"
+   ]
+  },
+  "business": {
+   "name": "Business",
+   "items": [
+    "Cartel of building firms overcharged for schools and hospitals, regulator says",
+    "Huge demand for Grand Theft Auto VI drives up shop sales",
+    "Why some cyclists run red lights - and what could stop them",
+    "We have never seen this many cyber-attacks. This is why they're happening",
+    "Japan lifts interest rate again, ending the year with most hikes since 1989",
+    "Amazon versus Walmart – the race for faster delivery",
+    "Can the Avengers assemble more job opportunities in the UK's film industry?",
+    "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+    "Crypto thefts soar past $9bn to new high, researchers say",
+    "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+    "Interest rates held at 4% in knife-edge vote but February rise possible",
+    "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+    "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+    "TikTok fined €1.9bn and told to stop 'addictive features'",
+    "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details"
+   ]
+  },
+  "technology": {
+   "name": "Technology",
+   "items": [
+    "007 will return - James Bond game sequel revealed to be in the works",
+    "We have never seen this many cyber-attacks. This is why they're happening",
+    "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+    "Anthropic unveils hundreds of potential biological AI discoveries",
+    "Crypto thefts soar past $9bn to new high, researchers say",
+    "Amazon versus Walmart – the race for faster delivery",
+    "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+    "TikTok fined €1.9bn and told to stop 'addictive features'",
+    "England's esports team crowned champions of Europe",
+    "A company has been hacked and my data has been stolen - what should I do?",
+    "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+    "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+    "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+    "Tech Life",
+    "Tech Now"
+   ]
+  },
+  "science": {
+   "name": "Science",
+   "items": [
+    "At least 21 killed by mudslide in Peruvian Andes",
+    "Eight people die as floods hit Tanzania's main city",
+    "Ursid meteor shower to light up the night sky this week",
+    "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
+    "Five countries first to receive cash from UN loss and damage climate fund",
+    "Why it matters that 2026 will become UK's warmest year on record",
+    "2026 will be UK's hottest year on record",
+    "2026 expected to be UK's warmest year on record, Met Office says",
+    "Charting a comeback for one of Scotland's rarest birds",
+    "'Deepfake' among 100 new AI terms developed for BSL users",
+    "Europe votes to develop independent astronaut programme",
+    "Net zero plan shows 'scale of the challenge' for Wales, says first minister",
+    "Water firms to cut bills by £209m over poor performance, Ofwat says",
+    "The growing appeal of a handmade Christmas",
+    "How Tulum's 'barefoot-luxury' tourism boom went bust"
+   ]
+  },
+  "sport": {
+   "name": "Sport",
+   "items": [
+    "Muller helps Vancouver Whitecaps win first MLS Cup",
+    "Second Test evenly poised after Head hits 151 - Australia v New Zealand scorecard",
+    "Russell leads Bath to record away win at Newcastle",
+    "Fernandez v Cherki - Man City's revolving door at number 10",
+    "Van Gerwen through and Coates beats Wright",
+    "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
+    "Frank 'irritated and angry' as Palace face 14 matches in 45 days",
+    "Dujardin secures double triumph in London",
+    "How swimming is trying to catch the eye beyond the Olympics",
+    "Chiesa seeking Liverpool exit - Saturday's gossip",
+    "Nyoni - the teenage midfielder who saved Liverpool a fortune",
+    "Who am I? Plus today's other quizzes",
+    "The people in football with a mission to save lives",
+    "Ferrari fire head of track engineering Togninalli",
+    "Middlesex & Cornish guilty of conduct breaches against female staff"
+   ]
+  }
+ }
+}
